@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Circolo Tennis Venosa: scuola tennis dai 4 anni, squadre di campionato, campi esterni e campo coperto, quote associative e tornei. Contrada San Felice, Venosa (PZ).">
+<meta name="theme-color" content="#14346B">
+<meta property="og:title" content="Circolo Tennis Venosa">
+<meta property="og:description" content="Scuola tennis FITP, squadre, campi e tornei a Venosa.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo.jpg">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Circolo Tennis Venosa</title>
+<meta name="claude:search" content="Sito del Circolo Tennis Venosa, circolo FITP in Contrada San Felice a Venosa (Potenza), fondato nel 1988. Presenta la scuola tennis dai 4 anni, le squadre di campionato, i campi, i servizi, le quote associative, la bacheca con gli avvisi e il Torneo di Natale con il tabellone, e i contatti con pulsante WhatsApp. Pagina unica pensata per il telefono, in grigio chiaro, blu e giallo, con foto ad arco. Sito di un tennis club, scuola tennis, Basilicata.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: warm one-page club site. Light grey ground, arch-shaped photos with a tennis-ball sun, rounded cards, blue and gold from the club logo. */
+:root {
+  --bg: #F2F3F5; --surface: #FFFFFF; --soft: #E5E8EC; --mist: #CDD3DB;
+  --ink: #1B2538; --muted: #5A6273; --rule: #DDE1E7;
+  --blue: #1F4E9C; --blue-ink: #1F4E9C; --on-blue: #FFFFFF;
+  --deep: #14346B; --on-deep: #F4F6FA;
+  --gold: #F2C230; --on-gold: #1B2538; --clay: #B4532B;
+  --shadow: 0 1px 2px rgba(20,30,50,.06), 0 14px 34px rgba(20,30,50,.10);
+  --font-display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #10151F; --surface: #182030; --soft: #1C2638; --mist: #34415E;
+    --ink: #F1F3F8; --muted: #AAB1C1; --rule: #2B3550;
+    --blue: #3C6FD1; --blue-ink: #92B4F2; --deep: #0B1E45; --clay: #EA9168;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 14px 34px rgba(0,0,0,.35); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10151F; --surface: #182030; --soft: #1C2638; --mist: #34415E;
+  --ink: #F1F3F8; --muted: #AAB1C1; --rule: #2B3550;
+  --blue: #3C6FD1; --blue-ink: #92B4F2; --deep: #0B1E45; --clay: #EA9168;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 14px 34px rgba(0,0,0,.35); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 3px; }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { display: flex; align-items: center; gap: .55rem; font-family: var(--font-body); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--clay); }
+.eyebrow::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: var(--gold); flex: none; }
+h2 { font-weight: 700; font-size: clamp(1.9rem, 6.5vw, 2.8rem); margin-top: .6rem; }
+h3 { font-weight: 700; font-size: 1.2rem; letter-spacing: -.01em; }
+.muted { color: var(--muted); }
+.intro { margin-top: 1rem; max-width: 36rem; color: var(--muted); font-size: 1.05rem; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: 0 1.4rem; border-radius: 999px; font: 600 1rem var(--font-body); text-decoration: none; border: 2px solid transparent; cursor: pointer; }
+.btn.primary { background: var(--blue); color: var(--on-blue); }
+.btn.gold { background: var(--gold); color: var(--on-gold); }
+.btn.ghost { border-color: var(--mist); color: var(--ink); background: transparent; }
+.btn.small { min-height: 44px; padding: 0 1.1rem; font-size: .95rem; background: var(--surface); color: var(--ink); border-color: var(--rule); }
+.cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.25rem; }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: transform .15s ease, box-shadow .15s ease; } .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(20,30,50,.18); } }
+
+/* hero */
+.hero { background: radial-gradient(110% 70% at 90% 0%, var(--soft) 0%, var(--bg) 62%); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 1rem); padding-bottom: 3.5rem; overflow: hidden; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; min-width: 0; }
+.brand img { display: block; width: 56px; height: 56px; border-radius: 50%; background: #fff; box-shadow: 0 2px 10px rgba(20,30,50,.22); flex: none; }
+.brand span { display: none; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; line-height: 1.1; }
+.btn.wans { min-height: 44px; padding: 0 1.1rem; font-size: .95rem; flex: none; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; margin-top: 2.25rem; }
+.hero-grid > * { min-width: 0; }
+.hero h1 { font-weight: 800; font-size: clamp(2.5rem, 10.5vw, 4.4rem); letter-spacing: -.035em; margin-top: .9rem; line-height: 1.02; }
+.hero h1 .hl { background: linear-gradient(transparent 68%, var(--gold) 68% 92%, transparent 92%); padding-inline: .06em; }
+.lead { margin-top: 1.25rem; max-width: 30rem; font-size: 1.15rem; color: var(--muted); }
+.hero-art { position: relative; width: min(100%, 360px); margin-inline: auto; padding-top: 2.5rem; }
+.arch { position: relative; z-index: 1; aspect-ratio: 4 / 5; border-radius: 999px 999px 28px 28px; overflow: hidden; background: var(--mist); box-shadow: var(--shadow); border: 6px solid var(--surface); }
+.arch img { display: block; width: 100%; height: 100%; max-width: 100%; object-fit: cover; }
+.ball { position: absolute; z-index: 0; width: 38%; right: -9%; top: 0; }
+.ball circle { fill: var(--gold); }
+.ball path { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; opacity: .9; }
+.badge { position: absolute; z-index: 2; left: -6%; bottom: 8%; max-width: 62%; padding: .75rem 1rem; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); font-size: .85rem; line-height: 1.3; color: var(--muted); }
+.badge strong { display: block; color: var(--ink); font-size: .92rem; }
+
+/* numbers */
+.numbers { margin-top: -1.75rem; position: relative; z-index: 3; }
+.numbers dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin: 0; }
+.numbers dl > div { background: var(--surface); border-radius: 22px; padding: 1.05rem 1.1rem; box-shadow: var(--shadow); min-width: 0; }
+.numbers dt { font-family: var(--font-display); font-weight: 800; font-size: 2.2rem; letter-spacing: -.03em; line-height: 1; color: var(--blue-ink); font-variant-numeric: tabular-nums; }
+.numbers dd { margin: .35rem 0 0; font-size: .9rem; color: var(--muted); line-height: 1.3; }
+
+/* menu */
+.menu { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); margin-top: 1.5rem; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); opacity: 0; pointer-events: none; }
+body.stuck::before { opacity: 1; }
+.menu ul { display: flex; gap: .35rem; list-style: none; margin: 0; padding: .6rem 0; overflow-x: auto; scrollbar-width: none; }
+.menu ul::-webkit-scrollbar { display: none; }
+.menu a { display: block; padding: .55rem 1.05rem; border-radius: 999px; font-weight: 600; font-size: .95rem; text-decoration: none; white-space: nowrap; background: transparent; }
+.menu a:hover { background: var(--soft); }
+.menu a[aria-current="true"] { background: var(--blue); color: var(--on-blue); }
+
+/* sections */
+section { padding-block: 3.5rem 0; scroll-margin-top: calc(64px + env(safe-area-inset-top, 0px)); }
+.band { background: var(--soft); border-radius: 40px; padding-block: 3.5rem; margin-top: 3.5rem; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
+.cols > * { min-width: 0; }
+.panel { background: var(--surface); border-radius: 26px; padding: 1.4rem; box-shadow: var(--shadow); }
+.panel h3 { margin-bottom: .9rem; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-top: 1px solid var(--rule); }
+.list li:first-child { border-top: 0; padding-top: 0; }
+.list li:last-child { padding-bottom: 0; }
+.list li span:last-child { color: var(--muted); text-align: right; }
+.staff li { display: block; }
+.staff strong { display: block; font-weight: 700; }
+.staff span { color: var(--muted); font-size: .95rem; }
+.sub-h { margin-top: 1.75rem; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
+/* carousels */
+.carousel { margin-top: 1.75rem; }
+.track { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: 28px; }
+.track::-webkit-scrollbar { display: none; }
+.track figure { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; }
+.frame { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 28px; background: var(--deep); }
+.frame img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: 100%; }
+.frame img.blur { object-fit: cover; filter: blur(22px) brightness(.7); transform: scale(1.15); }
+.frame img.main { object-fit: contain; }
+.track figcaption { margin-top: .7rem; font-weight: 600; }
+.cbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .75rem; }
+.cbar .count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .95rem; }
+.cbar .nav { display: flex; gap: .5rem; }
+.cbar .btn.small { min-width: 48px; min-height: 48px; padding: 0; font-size: 1.15rem; }
+@media (min-width: 640px) { .carousel.photos { max-width: 780px; } }
+
+/* bacheca */
+.btrack { align-items: flex-start; overflow-y: hidden; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: no-preference) { .btrack { transition: height .25s ease; } }
+.notice { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 28px; padding: 1.1rem; }
+.notice > * { min-width: 0; }
+.btrack > .notice { flex: 0 0 100%; scroll-snap-align: start; }
+.poster img, .notice > img { display: block; width: 100%; height: auto; border-radius: 20px; }
+.poster span { display: block; margin-top: .45rem; font-size: .9rem; color: var(--muted); }
+.pill { display: inline-block; font-weight: 700; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; padding: .35rem .85rem; border-radius: 999px; background: var(--gold); color: var(--on-gold); }
+.pill.off { background: var(--soft); color: var(--muted); }
+.notice h3 { font-weight: 800; font-size: 1.9rem; letter-spacing: -.03em; margin: .7rem 0 .3rem; }
+.notice .sub { color: var(--muted); }
+.join { margin-top: 1.1rem; padding: 1rem; border-radius: 20px; background: var(--soft); }
+.joinlabel { font-weight: 700; }
+.join .cta { margin-top: .7rem; }
+@media (min-width: 720px) { .notice { grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 2rem; padding: 1.25rem; align-items: center; } }
+
+/* contatti */
+.contact-sec { position: relative; overflow: hidden; background: var(--deep); color: var(--on-deep); border-radius: 40px 40px 0 0; margin-top: 3.5rem; padding-block: 3.5rem 3rem; }
+.contact-sec .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; }
+.contact-sec .wrap { position: relative; }
+.contact-sec .eyebrow { color: var(--gold); }
+.contact-sec h2 { color: var(--on-deep); }
+.contact { display: grid; gap: 1.5rem; margin-top: 1.75rem; }
+.contact > * { min-width: 0; }
+.contact h3 { color: var(--gold); font-size: 1rem; letter-spacing: .02em; margin-bottom: .6rem; }
+.num { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.num code { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; letter-spacing: -.02em; user-select: all; font-variant-numeric: tabular-nums; }
+.contact .btn.small { background: transparent; color: var(--on-deep); border-color: rgba(244,246,250,.4); }
+.contact .btn.primary { background: var(--gold); color: var(--on-gold); }
+address { font-style: normal; }
+.contact a.maps { display: inline-block; margin-top: .75rem; color: var(--gold); }
+.ico { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: transparent; color: var(--on-deep); border: 2px solid rgba(244,246,250,.4); text-decoration: none; }
+.ico svg { width: 22px; height: 22px; }
+.ico:hover { color: var(--gold); border-color: var(--gold); }
+footer { background: var(--deep); color: rgba(244,246,250,.75); padding-block: 1.5rem calc(1.75rem + env(safe-area-inset-bottom, 0px)); font-size: .9rem; }
+
+/* torneo */
+.tv-head { background: radial-gradient(110% 90% at 90% 0%, var(--soft) 0%, var(--bg) 70%); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 1rem); padding-bottom: 2rem; }
+.tv-head .back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 1rem; text-decoration: none; font-weight: 600; color: var(--blue-ink); }
+.tv-head h1 { margin: .7rem 0 0; font-weight: 800; font-size: clamp(2.3rem, 9.5vw, 3.8rem); letter-spacing: -.035em; line-height: 1.03; }
+.tv-head .sub { margin-top: .6rem; color: var(--muted); }
+#torneo section { padding-block: 2.5rem 0; }
+#torneo .notice { margin-top: 0; }
+.demo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; padding: .8rem 1rem; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); font-size: .95rem; color: var(--muted); }
+.demo > span:last-child { flex: 1 1 14rem; min-width: 0; }
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+.tab { min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); font: 600 .95rem var(--font-body); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--blue); color: var(--on-blue); border-color: var(--blue); }
+.hint { margin-top: 1rem; font-size: .9rem; color: var(--muted); }
+.bracket { display: flex; gap: 1.1rem; margin-top: .5rem; padding-bottom: 1rem; overflow-x: auto; }
+.round { flex: 0 0 240px; min-width: 0; display: flex; flex-direction: column; }
+.round h4 { margin: 0 0 .7rem; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); }
+.ms { flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: .8rem; }
+.match { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; }
+.pl { display: flex; justify-content: space-between; gap: .5rem; padding: .6rem .85rem; overflow-wrap: anywhere; }
+.pl + .pl { border-top: 1px solid var(--rule); }
+.pl.w { font-weight: 700; box-shadow: inset 4px 0 0 var(--gold); }
+.pl.tbd { color: var(--muted); font-style: italic; }
+.sc { padding: .35rem .85rem; font-size: .82rem; color: var(--muted); background: var(--soft); font-variant-numeric: tabular-nums; }
+.champ { text-align: center; padding: 1rem .85rem; border-radius: 16px; background: var(--deep); color: var(--on-deep); font-family: var(--font-display); font-weight: 700; overflow-wrap: anywhere; }
+.champ small { display: block; margin-bottom: .2rem; font-family: var(--font-body); font-weight: 500; font-size: .8rem; opacity: .8; }
+
+/* numbers variants */
+.numbers dt.txt { font-size: 1.3rem; line-height: 1.12; letter-spacing: -.02em; }
+.stars { display: flex; gap: .2rem; }
+.stars svg { width: 30px; height: 30px; fill: var(--gold); stroke: #C99A10; stroke-width: 1; }
+
+/* scuola */
+.school-bg { position: relative; overflow: hidden; border-radius: 32px; color: #fff; background: var(--deep); margin-top: 1.5rem; padding: 2.25rem 1.4rem 2rem; }
+.school-bg > img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 68%; }
+.school-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,30,69,.80) 0%, rgba(11,30,69,.64) 45%, rgba(11,30,69,.9) 100%); pointer-events: none; }
+.sb-in { position: relative; z-index: 1; max-width: 40rem; }
+.school-bg .eyebrow { color: var(--gold); }
+.school-bg h2 { color: #fff; }
+.school-bg .intro { color: rgba(255,255,255,.88); }
+.steps { list-style: none; counter-reset: st; margin: 1.75rem 0 0; padding: 0; display: grid; gap: 0; }
+.steps li { counter-increment: st; position: relative; padding: 0 0 1.1rem 3rem; min-height: 2.6rem; }
+.steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--gold); color: var(--on-gold); display: grid; place-items: center; font: 700 .95rem var(--font-display); }
+.steps li::after { content: ""; position: absolute; left: 1.02rem; top: 2.3rem; bottom: .2rem; width: 2px; background: rgba(242,194,48,.55); }
+.steps li:last-child { padding-bottom: 0; }
+.steps li:last-child::after { display: none; }
+.steps b { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -.01em; padding-top: .2rem; }
+.steps span { display: block; font-size: .9rem; color: rgba(255,255,255,.8); }
+.sub-h { margin-top: 2.25rem; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.staffgrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; margin-top: .9rem; }
+.person { display: flex; gap: 1rem; align-items: flex-start; background: var(--surface); border-radius: 24px; padding: 1.15rem; box-shadow: var(--shadow); min-width: 0; }
+.person > div { min-width: 0; }
+.av { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--blue); color: var(--on-blue); display: grid; place-items: center; font: 700 1rem var(--font-display); }
+.person h4 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; }
+.person .role { margin-top: .25rem; font-weight: 600; font-size: .95rem; }
+.person .det { margin-top: .35rem; font-size: .9rem; color: var(--muted); line-height: 1.45; }
+
+/* squadre e quote: tendine */
+.tlist { display: grid; gap: .65rem; margin-top: .9rem; align-items: start; }
+details.team, details.tess { background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); overflow: hidden; }
+details.team > summary, details.tess > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; padding: 1rem 1.15rem; min-height: 60px; }
+details > summary::-webkit-details-marker { display: none; }
+.tname { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -.01em; }
+.tsub { color: var(--muted); font-size: .95rem; }
+.chev { margin-left: auto; width: 12px; height: 12px; border-right: 2.5px solid var(--blue-ink); border-bottom: 2.5px solid var(--blue-ink); transform: rotate(45deg); transition: transform .2s ease; flex: none; margin-top: -4px; }
+details[open] > summary .chev { transform: rotate(-135deg); margin-top: 4px; }
+.tbody { padding: 0 1.15rem 1.15rem; }
+.soon { padding: 1rem; border-radius: 16px; border: 2px dashed var(--mist); color: var(--muted); font-size: .95rem; }
+.players { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 1rem; }
+.pcard { text-align: center; font-size: .92rem; font-weight: 600; }
+.pcard img { display: block; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; margin: 0 auto .4rem; }
+.tess .tp { margin-left: auto; font-family: var(--font-display); font-weight: 800; font-size: 1.7rem; letter-spacing: -.02em; color: var(--blue-ink); }
+.tess .tn { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
+.tess .chev { margin-left: .25rem; }
+.tess > summary { flex-wrap: nowrap; }
+.gold-card > summary { background: linear-gradient(100deg, rgba(242,194,48,.28), transparent 70%); }
+.tbody .lab { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; }
+table.prices { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.prices th, .prices td { padding: .7rem .4rem; text-align: right; border-top: 1px solid var(--rule); }
+.prices th:first-child { text-align: left; font-weight: 600; }
+.prices thead th { border-top: 0; font-size: .85rem; color: var(--muted); font-weight: 600; }
+.prices td { font-weight: 700; font-size: 1.1rem; }
+.fine { margin-top: 1rem; padding: .9rem 1.1rem; border-radius: 18px; background: var(--soft); font-size: .95rem; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* gallery dots */
+.dots { display: flex; flex-wrap: wrap; align-items: center; min-width: 0; }
+.dot { position: relative; width: 22px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.dot::before { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--mist); transition: transform .25s ease, background .25s ease, box-shadow .25s ease; }
+.dot[aria-current="true"]::before { background: var(--gold); transform: scale(1.5); box-shadow: 0 0 0 3px rgba(242,194,48,.3), 0 0 12px 3px rgba(242,194,48,.75); }
+@media (prefers-reduced-motion: reduce) { .dot::before, .chev { transition: none; } }
+
+@media (min-width: 480px) { .brand span { display: block; } }
+@media (min-width: 640px) {
+  .numbers dl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cols { grid-template-columns: 1fr 1fr; }
+  .staffgrid { grid-template-columns: 1fr 1fr; }
+  .tlist { grid-template-columns: 1fr 1fr; }
+  .contact { grid-template-columns: 1.2fr 1fr; }
+}
+@media (min-width: 820px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 3rem; }
+  .hero-art { width: 100%; max-width: 380px; margin-inline: 0 auto; }
+  .school { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 3rem; }
+  .school figure { margin-inline: 0; }
+}
+</style>
+
+<div id="home">
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#" aria-label="Circolo Tennis Venosa"><img src="img/logo.jpg" alt="Logo A.S.D. Circolo Tennis Venosa 1988" width="56" height="56"><span>Circolo<br>Tennis Venosa</span></a>
+      <a class="btn gold wans" href="https://ctvenosa.wansport.com/en-us/" target="_blank" rel="noopener">Prenota · Iscriviti</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">A.S.D. · Venosa (PZ) · dal 1988</p>
+        <h1>Benvenuti al <span class="hl">Circolo Tennis Venosa</span></h1>
+        <p class="lead">Scuola tennis dai 4 anni, squadre agonistiche, attività sociale e centro di aggregazione provinciale 2026/2027.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://wa.me/393201660823?text=Buongiorno%2C%20vorrei%20informazioni%20sulla%20scuola%20tennis" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          <a class="btn ghost" href="#contatti">Dove siamo</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg class="ball" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58"/><path d="M12 28c28 8 44 28 44 60M108 92c-28-8-44-28-44-60"/></svg>
+        <div class="arch"><img src="img/campi.jpg" alt="I campi in cemento blu del circolo con il campo coperto sullo sfondo" width="1446" height="1087" fetchpriority="high"></div>
+        <p class="badge"><strong>Centro di aggregazione provinciale</strong>2026/2027</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="numbers">
+  <div class="wrap">
+    <dl>
+      <div><dt>1988</dt><dd>anno di fondazione</dd></div>
+      <div><dt>135</dt><dd>tesserati FITP</dd></div>
+      <div><dt class="txt">Campioni regionali</dt><dd>a squadre 2026: Under 12 femminile e Under 16 maschile</dd></div>
+      <div><dt class="stars" role="img" aria-label="3 stelle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.8-4.8 4.5 1.3 6.5L12 17.4 6.2 20.6l1.3-6.5L2.7 9.6l6.5-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.8-4.8 4.5 1.3 6.5L12 17.4 6.2 20.6l1.3-6.5L2.7 9.6l6.5-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.8-4.8 4.5 1.3 6.5L12 17.4 6.2 20.6l1.3-6.5L2.7 9.6l6.5-.8z"/></svg></dt><dd>Standard School FITP</dd></div>
+    </dl>
+  </div>
+</div>
+
+<nav class="menu" aria-label="Capitoli">
+  <div class="wrap">
+    <ul>
+      <li><a href="#bacheca">Bacheca</a></li>
+      <li><a href="#scuola">Scuola tennis</a></li>
+      <li><a href="#squadre">Squadre</a></li>
+      <li><a href="#circolo">Il circolo</a></li>
+      <li><a href="#quote">Quote</a></li>
+      <li><a href="#galleria">Foto</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section id="bacheca">
+    <div class="wrap">
+      <p class="eyebrow">Bacheca</p>
+      <h2>Avvisi e tornei</h2>
+      <div class="carousel">
+        <div class="track btrack" id="btrack" tabindex="0" role="region" aria-label="Avvisi e tornei">
+          <article class="notice">
+            <img src="img/post-fjp.jpg" alt="Collage di foto: bambini con le medaglie insieme ai tecnici sul campo coperto durante la prima tappa" width="900" height="887">
+            <div>
+              <span class="pill">Novità</span>
+              <h3>Prima tappa FJP – Provincia di Potenza</h3>
+              <p class="sub">Le foto della giornata, con i bambini e i tecnici sul campo, sono sulla pagina Facebook del circolo.</p>
+              <div class="cta">
+                <a class="btn primary" href="https://www.facebook.com/share/p/1E9AThiqiG/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" width="20" height="20"><path d="M13.5 21v-7.5h2.6l.5-3h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.4v3h2.6V21h3.5z"/></svg> Vedi il post su Facebook</a>
+              </div>
+            </div>
+          </article>
+          <article class="notice">
+            <a class="poster" href="img/torneo-natale.jpg" target="_blank" rel="noopener">
+              <img src="img/torneo-natale.jpg" alt="Locandina del Torneo di Natale del Circolo Tennis Venosa, dal 23 dicembre al 6 gennaio" width="1000" height="1250">
+              <span>Tocca per ingrandire la locandina</span>
+            </a>
+            <div>
+              <span class="pill tstatus">Torneo</span>
+              <h3>Torneo di Natale</h3>
+              <p class="sub">Singolare maschile e femminile · Doppio misto</p>
+              <div class="join">
+            <p class="joinlabel">Iscriviti entrando nel gruppo</p>
+            <div class="cta">
+              <a class="btn primary" href="https://chat.whatsapp.com/IZk8NXwp42ZHwPngwKVsea" target="_blank" rel="noopener">Singolare maschile</a>
+              <a class="btn primary" href="https://chat.whatsapp.com/CNxoS35zoj1BAn3Y1DjavH" target="_blank" rel="noopener">Singolare femminile</a>
+              <a class="btn primary" href="https://chat.whatsapp.com/CjuHpouPWNtK7ZKNRWKejG" target="_blank" rel="noopener">Doppio misto</a>
+            </div>
+          </div>
+              <div class="cta">
+                <a class="btn small" href="#torneo-natale">Tabellone e dettagli</a>
+                <a class="btn small" href="https://wa.me/393201660823?text=Buongiorno%20Maestro%20Mario%2C%20vorrei%20informazioni%20sul%20Torneo%20di%20Natale" target="_blank" rel="noopener">Info su WhatsApp</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="cbar">
+          <span class="count" id="bcount" aria-live="polite">1 / 2</span>
+          <div class="nav">
+            <button class="btn small" type="button" id="bprev" aria-label="Avviso precedente">&larr;</button>
+            <button class="btn small" type="button" id="bnext" aria-label="Avviso successivo">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scuola">
+    <div class="wrap">
+      <div class="school-bg">
+        <img class="bg" src="img/scuola.jpg" alt="Un bambino colpisce la pallina in una piazza con le linee di un campo, davanti a un castello; altri bambini aspettano il loro turno" loading="lazy" width="900" height="1122">
+        <div class="sb-in">
+          <p class="eyebrow">Scuola Tennis</p>
+          <h2>Si comincia a 4 anni</h2>
+          <p class="intro">Si parte con il Baby tennis e si cresce passo dopo passo. La nostra scuola tennis accompagna ogni allievo lungo tutto il percorso formativo, attraverso tutte le fasi didattiche del tennis.</p>
+          <ol class="steps">
+            <li><b>Baby tennis</b><span>dai 4 anni</span></li>
+            <li><b>Avviamento</b></li>
+            <li><b>Pre-perfezionamento</b></li>
+            <li><b>Perfezionamento</b></li>
+            <li><b>Specializzazione</b></li>
+          </ol>
+        </div>
+      </div>
+      <h3 class="sub-h">Staff tecnico</h3>
+      <div class="staffgrid">
+        <article class="person"><span class="av" aria-hidden="true">ME</span><div><h4>Mario Alberto Elefante</h4><p class="role">Maestro Nazionale FITP e Preparatore fisico di 1° grado FITP di tennis</p><p class="det">Direttore della scuola tennis · Fiduciario FITP · Best ranking 2.7</p><p class="det">Laureato in Scienze delle attività motorie e sportive, specializzato in Management dello sport</p></div></article>
+        <article class="person"><span class="av" aria-hidden="true">GE</span><div><h4>Giuseppe Elefante</h4><p class="role">Istruttore di 2° grado FITP</p></div></article>
+        <article class="person"><span class="av" aria-hidden="true">PS</span><div><h4>Pasquale Sepe</h4><p class="role">Preparatore fisico di 2° grado FITP di tennis</p><p class="det">Laureato ISEF</p></div></article>
+        <article class="person"><span class="av" aria-hidden="true">GG</span><div><h4>Dott.ssa Giusi Garripoli</h4><p class="role">Educatrice alimentare FITP</p><p class="det">Laureata in Scienze della nutrizione umana</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="squadre" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Agonismo</p>
+      <h2>Le nostre squadre</h2>
+      <p class="intro">Tocca una squadra per vedere i giocatori.</p>
+      <h3 class="sub-h">Campionati a squadre</h3>
+      <div class="tlist">
+        <details class="team" name="squadra"><summary><span class="tname">Serie C</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+        <details class="team" name="squadra"><summary><span class="tname">Serie D1</span><span class="tsub">Maschile</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+        <details class="team" name="squadra"><summary><span class="tname">Serie D2</span><span class="tsub">Femminile</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+      </div>
+      <h3 class="sub-h">Settore giovanile</h3>
+      <div class="tlist">
+        <details class="team" name="squadra"><summary><span class="tname">Under 12</span><span class="tsub">Femminile</span><span class="pill">Campioni regionali 2026</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+        <details class="team" name="squadra"><summary><span class="tname">Under 14</span><span class="tsub">Femminile</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+        <details class="team" name="squadra"><summary><span class="tname">Under 14</span><span class="tsub">Maschile</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+        <details class="team" name="squadra"><summary><span class="tname">Under 16</span><span class="tsub">Maschile</span><span class="pill">Campioni regionali 2026</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p class="soon">Qui compariranno i giocatori della squadra, con foto e nome.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="circolo">
+    <div class="wrap">
+      <p class="eyebrow">Il circolo</p>
+      <h2>Campi e servizi</h2>
+      <div class="cols">
+        <div class="panel">
+          <h3>Campi</h3>
+          <ul class="list">
+            <li><span>Campo coperto</span><span>1</span></li>
+            <li><span>Campi esterni</span><span>2</span></li>
+            <li><span>Illuminazione</span><span>LED</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Servizi</h3>
+          <ul class="list">
+            <li><span>Incordatura</span></li>
+            <li><span>Spogliatoi e docce M/F</span></li>
+            <li><span>Bar</span></li>
+            <li><span>Parcheggio interno</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap">
+      <p class="eyebrow">Quote associative</p>
+      <h2>Diventa socio</h2>
+      <p class="intro">Tocca una tessera per vedere i prezzi dei campi.</p>
+      <div class="tlist">
+        <details class="tess gold-card"><summary><span class="tn">Tessera Gold</span><span class="tp">€140</span><span class="chev" aria-hidden="true"></span></summary>
+          <div class="tbody"><p class="lab">Prezzi campo per i soci Gold</p><table class="prices"><thead><tr><th scope="col"><span class="visually-hidden">Campo</span></th><th scope="col">Singolo</th><th scope="col">Doppio</th></tr></thead><tbody><tr><th scope="row">Campi esterni</th><td>€0,50</td><td>€0,50</td></tr><tr><th scope="row">Campo coperto</th><td>€1,00</td><td>€0,50</td></tr></tbody></table></div></details>
+        <details class="tess"><summary><span class="tn">Tessera socio ordinario</span><span class="tp">€35</span><span class="chev" aria-hidden="true"></span></summary>
+          <div class="tbody"><p class="lab">Prezzi campo per i soci ordinari</p><table class="prices"><thead><tr><th scope="col"><span class="visually-hidden">Campo</span></th><th scope="col">Singolo</th><th scope="col">Doppio</th></tr></thead><tbody><tr><th scope="row">Campi esterni</th><td>€2,00</td><td>€1,50</td></tr><tr><th scope="row">Campo coperto</th><td>€4,00</td><td>€3,50</td></tr></tbody></table></div></details>
+      </div>
+      <p class="fine">Prezzi del campo a ora, per persona. Le tessere FITP non sono incluse nel prezzo.</p>
+      <div class="cta"><a class="btn primary" href="https://ctvenosa.wansport.com/en-us/" target="_blank" rel="noopener">Diventa socio su Wansport</a></div>
+    </div>
+  </section>
+
+  <section id="galleria">
+    <div class="wrap">
+      <p class="eyebrow">Il circolo in foto</p>
+      <h2>Vieni a vederlo</h2>
+      <div class="carousel photos">
+        <div class="track" id="track" tabindex="0" role="region" aria-label="Foto del circolo">
+          <figure><div class="frame"><img class="blur" src="img/campi-simmetrici.jpg" alt="" aria-hidden="true" width="1100" height="815"><img class="main" src="img/campi-simmetrici.jpg" alt="Due campi esterni con i fari di illuminazione" width="1100" height="815"></div><figcaption>I campi esterni</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/campi-rete.jpg" alt="" aria-hidden="true" loading="lazy" width="1100" height="825"><img class="main" src="img/campi-rete.jpg" alt="Campi visti attraverso la recinzione con il campo coperto sullo sfondo" loading="lazy" width="1100" height="825"></div><figcaption>I campi e il campo coperto</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/tendone.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="1000"><img class="main" src="img/tendone.jpg" alt="Il campo coperto e i campi esterni del circolo" loading="lazy" width="1000" height="1000"></div><figcaption>Il campo coperto e i campi esterni</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/erba.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="752"><img class="main" src="img/erba.jpg" alt="Campo da touch tennis in erba del circolo" loading="lazy" width="1000" height="752"></div><figcaption>Il campo da touch tennis in erba</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/ingresso.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="750"><img class="main" src="img/ingresso.jpg" alt="Ingresso del circolo con pini e cancello verde" loading="lazy" width="1000" height="750"></div><figcaption>L'ingresso</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/parcheggio.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="750"><img class="main" src="img/parcheggio.jpg" alt="Parcheggio del circolo" loading="lazy" width="1000" height="750"></div><figcaption>Il parcheggio</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/terrazza.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="750"><img class="main" src="img/terrazza.jpg" alt="Terrazza del club house con tavoli e divani" loading="lazy" width="1000" height="750"></div><figcaption>La terrazza del club house</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/clubhouse-interno.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="748"><img class="main" src="img/clubhouse-interno.jpg" alt="Sala del club house con bar" loading="lazy" width="1000" height="748"></div><figcaption>Il club house</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/sala.jpg" alt="" aria-hidden="true" loading="lazy" width="1000" height="752"><img class="main" src="img/sala.jpg" alt="Sala con tavoli e postazione di incordatura" loading="lazy" width="1000" height="752"></div><figcaption>Sala e servizio incordatura</figcaption></figure>
+          <figure><div class="frame"><img class="blur" src="img/spogliatoi.jpg" alt="" aria-hidden="true" loading="lazy" width="800" height="1067"><img class="main" src="img/spogliatoi.jpg" alt="Spogliatoio con panche e appendiabiti" loading="lazy" width="800" height="1067"></div><figcaption>Gli spogliatoi</figcaption></figure>
+        </div>
+        <div class="cbar">
+          <div class="dots" id="dots" role="group" aria-label="Scegli la foto"></div>
+          <div class="nav">
+            <button class="btn small" type="button" id="prev" aria-label="Foto precedente">&larr;</button>
+            <button class="btn small" type="button" id="next" aria-label="Foto successiva">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" class="contact-sec">
+    <img class="bg" src="img/clubhouse-sera.jpg" alt="" loading="lazy" width="1448" height="1086">
+    <div class="wrap">
+      <p class="eyebrow">Contatti</p>
+      <h2>Vieni a trovarci</h2>
+      <div class="contact">
+        <div>
+          <h3>Telefono e WhatsApp</h3>
+          <div class="num">
+            <code id="tel">+39 320 166 0823</code>
+            <button class="btn small" type="button" id="copy">Copia numero</button>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="https://wa.me/393201660823?text=Buongiorno%2C%20vorrei%20informazioni%20sulla%20scuola%20tennis" target="_blank" rel="noopener">Apri WhatsApp</a>
+            <a class="btn small" href="https://ctvenosa.wansport.com/en-us/" target="_blank" rel="noopener">Prenota il campo</a>
+            <a class="ico" href="https://www.facebook.com/circolotennisvenosa/" target="_blank" rel="noopener" aria-label="Facebook del circolo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.5-3h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.4v3h2.6V21h3.5z"/></svg></a>
+            <a class="ico" href="https://www.instagram.com/ctvenosa/" target="_blank" rel="noopener" aria-label="Instagram del circolo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Indirizzo</h3>
+          <address>Circolo Tennis Venosa<br>Contrada San Felice<br>85029 Venosa (PZ)</address>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=Circolo+Tennis+Venosa+Contrada+San+Felice+Venosa" target="_blank" rel="noopener">Apri su Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A.S.D. Circolo Tennis Venosa · affiliato FITP · gestisce i campi comunali di Venosa.</p>
+  </div>
+</footer>
+</div>
+
+<div id="torneo" hidden>
+  <header class="tv-head">
+    <div class="wrap">
+      <a class="back" href="#">&larr; Circolo Tennis Venosa</a>
+      <p class="eyebrow">Dal 23 dicembre al 6 gennaio</p>
+      <h1>Torneo di Natale</h1>
+      <p class="sub">Singolare maschile e femminile · Doppio misto</p>
+    </div>
+  </header>
+  <main>
+    <section id="iscrizioni">
+      <div class="wrap">
+        <article class="notice">
+          <a class="poster" href="img/torneo-natale.jpg" target="_blank" rel="noopener">
+            <img src="img/torneo-natale.jpg" alt="Locandina del Torneo di Natale del Circolo Tennis Venosa" width="1000" height="1250">
+            <span>Tocca per ingrandire la locandina</span>
+          </a>
+          <div>
+            <span class="pill tstatus">Torneo</span>
+            <div class="join">
+            <p class="joinlabel">Iscriviti entrando nel gruppo</p>
+            <div class="cta">
+              <a class="btn primary" href="https://chat.whatsapp.com/IZk8NXwp42ZHwPngwKVsea" target="_blank" rel="noopener">Singolare maschile</a>
+              <a class="btn primary" href="https://chat.whatsapp.com/CNxoS35zoj1BAn3Y1DjavH" target="_blank" rel="noopener">Singolare femminile</a>
+              <a class="btn primary" href="https://chat.whatsapp.com/CjuHpouPWNtK7ZKNRWKejG" target="_blank" rel="noopener">Doppio misto</a>
+            </div>
+          </div>
+            <div class="cta">
+              <a class="btn small" href="https://wa.me/393201660823?text=Buongiorno%20Maestro%20Mario%2C%20vorrei%20informazioni%20sul%20Torneo%20di%20Natale" target="_blank" rel="noopener">Info su WhatsApp</a>
+              <a class="btn small" href="#">Torna al sito</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tabellone">
+      <div class="wrap">
+        <p class="eyebrow">Torneo di Natale</p>
+        <h2>Tabellone</h2>
+        <p class="demo"><span class="pill off">Esempio</span><span>Nomi e risultati di prova: serve solo a mostrare come sarà il tabellone.</span></p>
+        <div class="tabs" role="tablist" aria-label="Tabelloni">
+          <button class="tab" type="button" role="tab" data-k="m" aria-selected="true">Singolare maschile</button>
+          <button class="tab" type="button" role="tab" data-k="f" aria-selected="false">Singolare femminile</button>
+          <button class="tab" type="button" role="tab" data-k="d" aria-selected="false">Doppio misto</button>
+        </div>
+        <p class="hint">Scorri di lato per vedere tutto il tabellone.</p>
+        <div class="bracket" id="bracket" tabindex="0" role="region" aria-label="Tabellone"></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>A.S.D. Circolo Tennis Venosa · Contrada San Felice, Venosa (PZ)</p></div></footer>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy');
+  var tel = document.getElementById('tel');
+  btn.addEventListener('click', function () {
+    var txt = tel.textContent;
+    function done() { btn.textContent = 'Numero copiato'; setTimeout(function () { btn.textContent = 'Copia numero'; }, 2000); }
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(tel);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Numero selezionato';
+    }
+    try { navigator.clipboard.writeText(txt).then(done, fallback); } catch (e) { fallback(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  var t = document.getElementById('track'), box = document.getElementById('dots');
+  var n = t.children.length, timer = null, paused = false, visible = true, resume = null, dots = [];
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function step() { return n > 1 ? t.children[1].offsetLeft - t.children[0].offsetLeft : t.clientWidth; }
+  function idx() { return Math.max(0, Math.min(n - 1, Math.round(t.scrollLeft / step()))); }
+  function go(i) { i = (i + n) % n; t.scrollTo({ left: i * step(), behavior: reduce ? 'auto' : 'smooth' }); }
+  function mark() { var c = idx(); dots.forEach(function (d, i) { if (i === c) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
+  for (var i = 0; i < n; i++) (function (i) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'dot';
+    b.setAttribute('aria-label', 'Foto ' + (i + 1) + ' di ' + n);
+    b.addEventListener('click', function () { go(i); });
+    box.appendChild(b); dots.push(b);
+  })(i);
+  t.addEventListener('scroll', mark, { passive: true });
+  document.getElementById('prev').addEventListener('click', function () { go(idx() - 1); });
+  document.getElementById('next').addEventListener('click', function () { go(idx() + 1); });
+  t.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); }
+  });
+  function hold() { paused = true; if (resume) { clearTimeout(resume); resume = null; } }
+  function release(ms) { if (resume) clearTimeout(resume); resume = setTimeout(function () { paused = false; }, ms); }
+  ['pointerdown', 'touchstart', 'focusin'].forEach(function (ev) { t.addEventListener(ev, hold, { passive: true }); });
+  ['pointerup', 'touchend', 'pointercancel', 'focusout'].forEach(function (ev) { t.addEventListener(ev, function () { release(6000); }, { passive: true }); });
+  t.addEventListener('mouseenter', hold);
+  t.addEventListener('mouseleave', function () { release(800); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.4 }).observe(t);
+  if (!reduce) timer = setInterval(function () { if (!paused && visible && !document.hidden) go(idx() + 1); }, 4500);
+  mark();
+})();
+</script>
+<script>
+(function () {
+  var nav = document.querySelector('.menu');
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function upd() {
+    var topPx = parseFloat(getComputedStyle(nav).top) || 0;
+    document.body.classList.toggle('stuck', nav.getBoundingClientRect().top <= topPx + 1);
+    var cur = -1, line = topPx + nav.offsetHeight + 40;
+    secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top <= line) cur = i; });
+    links.forEach(function (a, i) { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  window.addEventListener('scroll', upd, { passive: true });
+  window.addEventListener('resize', upd);
+  upd();
+})();
+</script>
+<script>
+(function () {
+  var now = new Date(), deadline = new Date(2026, 11, 18, 12, 0), end = new Date(2027, 0, 6, 23, 59);
+  var txt = 'Iscrizioni aperte', off = false;
+  if (now > deadline && now <= end) { txt = 'Iscrizioni chiuse'; off = true; }
+  else if (now > end) { txt = 'Concluso'; off = true; }
+  document.querySelectorAll('.tstatus').forEach(function (p) { p.textContent = txt; p.className = 'pill tstatus' + (off ? ' off' : ''); });
+  document.querySelectorAll('.join').forEach(function (j) { j.hidden = now > deadline; });
+})();
+</script>
+<script>
+(function () {
+  var t = document.getElementById('btrack'), c = document.getElementById('bcount');
+  var n = t.children.length;
+  function idx() { return Math.min(n - 1, Math.round(t.scrollLeft / t.clientWidth)); }
+  function fit() { var s = t.children[idx()]; if (s) t.style.height = s.offsetHeight + 'px'; }
+  function go(i) { i = Math.max(0, Math.min(n - 1, i)); t.children[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' }); }
+  t.addEventListener('scroll', function () { c.textContent = (idx() + 1) + ' / ' + n; fit(); }, { passive: true });
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  document.getElementById('bprev').addEventListener('click', function () { go(idx() - 1); });
+  document.getElementById('bnext').addEventListener('click', function () { go(idx() + 1); });
+  t.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); }
+  });
+  fit();
+})();
+</script>
+<script>
+(function () {
+  var DRAWS = {
+    m: [
+      { t: 'Quarti di finale', ms: [
+        { a: 'Giocatore 1', b: 'Giocatore 8', sc: '6-2 6-3', w: 'a' },
+        { a: 'Giocatore 4', b: 'Giocatore 5', sc: '4-6 6-3 6-4', w: 'a' },
+        { a: 'Giocatore 2', b: 'Giocatore 7', sc: '6-1 6-4', w: 'a' },
+        { a: 'Giocatore 3', b: 'Giocatore 6', sc: '7-5 6-4', w: 'a' } ] },
+      { t: 'Semifinali', ms: [
+        { a: 'Giocatore 1', b: 'Giocatore 4', sc: '6-4 7-5', w: 'a' },
+        { a: 'Giocatore 2', b: 'Giocatore 3', sc: 'Da giocare', w: null } ] },
+      { t: 'Finale', ms: [ { a: 'Giocatore 1', b: null, sc: 'Da giocare', w: null } ] }
+    ],
+    f: [
+      { t: 'Semifinali', ms: [
+        { a: 'Giocatrice 1', b: 'Giocatrice 4', sc: '6-3 6-2', w: 'a' },
+        { a: 'Giocatrice 2', b: 'Giocatrice 3', sc: '3-6 6-4 6-2', w: 'a' } ] },
+      { t: 'Finale', ms: [ { a: 'Giocatrice 1', b: 'Giocatrice 2', sc: 'Da giocare', w: null } ] }
+    ],
+    d: [
+      { t: 'Semifinali', ms: [
+        { a: 'Coppia 1', b: 'Coppia 4', sc: '6-4 6-4', w: 'a' },
+        { a: 'Coppia 2', b: 'Coppia 3', sc: 'Da giocare', w: null } ] },
+      { t: 'Finale', ms: [ { a: 'Coppia 1', b: null, sc: 'Da giocare', w: null } ] }
+    ]
+  };
+  var box = document.getElementById('bracket');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function row(name, win) {
+    var r = el('div', 'pl' + (win ? ' w' : '') + (name ? '' : ' tbd'));
+    r.appendChild(el('span', null, name || 'Da definire'));
+    return r;
+  }
+  function render(k) {
+    box.textContent = '';
+    DRAWS[k].forEach(function (rd) {
+      var col = el('div', 'round'); col.appendChild(el('h4', null, rd.t));
+      var ms = el('div', 'ms');
+      rd.ms.forEach(function (m) {
+        var c = el('div', 'match');
+        c.appendChild(row(m.a, m.w === 'a'));
+        c.appendChild(row(m.b, m.w === 'b'));
+        c.appendChild(el('div', 'sc', m.sc));
+        ms.appendChild(c);
+      });
+      col.appendChild(ms); box.appendChild(col);
+    });
+    var ch = el('div', 'round'); ch.appendChild(el('h4', null, 'Vincitore'));
+    var cm = el('div', 'ms'); var cc = el('div', 'champ'); cc.appendChild(el('small', null, 'Torneo di Natale')); cc.appendChild(document.createTextNode('Da assegnare'));
+    cm.appendChild(cc); ch.appendChild(cm); box.appendChild(ch);
+    box.scrollLeft = 0;
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (x) { x.setAttribute('aria-selected', x === t ? 'true' : 'false'); });
+      render(t.getAttribute('data-k'));
+    });
+  });
+  render('m');
+})();
+</script>
+<script>
+(function () {
+  var home = document.getElementById('home'), tv = document.getElementById('torneo');
+  var wasTv = false;
+  function route() {
+    var on = location.hash === '#torneo-natale';
+    home.hidden = on; tv.hidden = !on;
+    if (on) { window.scrollTo(0, 0); wasTv = true; return; }
+    var id = location.hash.slice(1), el = id && document.getElementById(id);
+    if (el) el.scrollIntoView(); else if (wasTv) window.scrollTo(0, 0);
+    wasTv = false;
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
